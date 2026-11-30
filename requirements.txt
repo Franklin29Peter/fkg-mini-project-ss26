@@ -1,0 +1,10 @@
+rdflib
+pandas
+numpy
+scikit-learn
+networkx
+matplotlib
+seaborn
+tqdm
+joblib
+pyyaml
